@@ -37,6 +37,24 @@ export default function Home() {
           </h1>
         </div>
 
+        {/* App Store Badge */}
+        <div className="flex justify-center pt-6">
+          <a 
+            href="https://apps.apple.com/nl/app/crystal-football/id6748298242?l=en-GB"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition-transform hover:scale-105"
+          >
+            <Image
+              src="/black-apple-button.svg"
+              alt="Download on the App Store"
+              width={180}
+              height={54}
+              className="w-auto h-12 md:h-14"
+            />
+          </a>
+        </div>
+
         {/* Support and Legal */}
         <div className="pt-8 space-y-4">
           {/* Support Email */}
