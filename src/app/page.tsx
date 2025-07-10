@@ -43,7 +43,7 @@ export default function Home() {
             href="https://apps.apple.com/nl/app/crystal-football/id6748298242?l=en-GB"
             target="_blank"
             rel="noopener noreferrer"
-            className="transition-transform hover:scale-105"
+            className="transition-opacity hover:opacity-75"
           >
             <Image
               src="/black-apple-button.svg"
