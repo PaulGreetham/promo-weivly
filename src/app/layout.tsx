@@ -19,8 +19,8 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Crystal Football",
-  description: "Crystal Football is a football prediction & odds comparison platform.",
+  title: "Weivly",
+  description: "Weivly is a football prediction & odds comparison platform.",
 };
 
 export default function RootLayout({

@@ -3,7 +3,7 @@ export const PrivacyContent = () => (
     <h3 className="text-lg font-semibold mb-4">Privacy Policy</h3>
     <div className="space-y-4 text-sm">
       <p>
-        At Crystal Football, we are committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website or use our services.
+        At Weivly, we are committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website or use our services.
       </p>
       
       <h4 className="font-semibold">1. Information We Collect</h4>

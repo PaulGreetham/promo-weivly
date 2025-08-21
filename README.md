@@ -1,3 +1,3 @@
-## Crystal Football
+## Weivly
 
-A promo holding page for Crystal Football.
+A promo holding page for Weivly.
